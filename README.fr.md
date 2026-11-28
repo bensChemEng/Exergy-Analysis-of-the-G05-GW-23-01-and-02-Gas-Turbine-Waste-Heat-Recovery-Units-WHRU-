@@ -10,6 +10,16 @@
   <em>Figure 1 : Unités de récupération de chaleur fatale G05-GW-23-01 et 02 des compresseurs de gaz booster, vue schématique (non à l'échelle).</em>
 </p>
 
+## Contenu
+
+- [Aperçu](#aperçu)
+- [Méthode](#méthodes)
+- [Résultats clés](#résultats-clés)
+- [Pourquoi la division UA est importante](#pourquoi-la-division-ua-est-importante)
+- [Outils](#outils)
+- [Compétences](#compétences)
+- [Notes](#notes)
+
 ## Aperçu
 Analyse exergétique d'une installation à deux unités de récupération de chaleur fatale (WHRU) récupérant la chaleur des gaz d'échappement des turbines des compresseurs de gaz booster dans une installation centrale de traitement (CPF) du gaz naturel.
 
