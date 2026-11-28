@@ -15,7 +15,7 @@
 - [Overview](#overview)
 - [Method](#methods)
 - [Key Results](#key-results)
-- [Why the UA Split Matters] (#why-the-ua-split-matters)
+- [Why the UA Split Matters] (#Why-the-UA-Split-Matters)
 - [Tools](#tools)
 - [Skills](#skills)
 - [Notes](#notes)
