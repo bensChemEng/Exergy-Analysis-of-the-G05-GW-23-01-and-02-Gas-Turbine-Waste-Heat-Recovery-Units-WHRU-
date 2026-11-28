@@ -10,6 +10,16 @@
   <em>Figure 1: G05-GW-23-01 and 02 Waste Heat Recovery Units from Booster Gas Compressors, schematic view (not to scale).</em>
 </p>
 
+## Contents
+
+- [Overview](#overview)
+- [Method](#methods)
+- [Key Results](#key-results)
+- [Why the UA Split Matters] (#why-the-ua-split-matters)
+- [Tools](#tools)
+- [Skills](#skills)
+- [Notes](#notes)
+
 ## Overview
 Exergy analysis of a double Waste Heat Recovery Unit (WHRU) installation recovering heat from the exhaust gases of the booster gas compressor turbines in a Central Processing Facility (CPF) for natural gas treatment.
 
