@@ -28,9 +28,9 @@ The overall exergy efficiency of a gas-turbine WHRU is calculated from the gas a
 ## Method
 - Gas and oil exergies computed for each of the **16 rows** of the WHRU.
 - Two configurations compared:
-  1. **Linear temperature profile:** linear temperature rise of the oil and linear temperature decay of the exhaust gas between the unit inlets and outlets.
-  2. **UA split:** row-specific UA, temperatures and pressures.
-- Exergy destruction (ΔĖ<sub>destruc</sub>) and exergy efficiency (η<sub>ex</sub>) evaluated per row, together with the cumulative share of the total exergy destruction.
+  - **Linear temperature profile:** linear temperature rise of the oil and linear temperature decay of the exhaust gas between the unit inlets and outlets.
+  - **UA split:** row-specific UA, temperatures and pressures.
+- Exergy destruction (ΔĖ<sub>destruction</sub>) and exergy efficiency (η<sub>ex</sub>) evaluated per row, together with the cumulative share of the total exergy destruction.
 
 ## Key Results
 - **Overall exergy efficiency:** η<sub>ex</sub> = 57,666 %, with **2,735 MW** of exergy destroyed.
