@@ -1,4 +1,4 @@
-<img width="157" height="20" alt="image" src="https://github.com/user-attachments/assets/fc4cf948-9af0-4187-a071-2bf638039a8e" />[English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md)
+[English](README.md) | [Deutsch](README.de.md) | [Français](README.fr.md)
 
 # Exergy Analysis of the G05-GW-23-01 and 02 Gas-Turbine Waste Heat Recovery Units (WHRU) from Booster Gas Compressors (Excel), Rhourde-Nouss
 
