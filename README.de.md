@@ -33,7 +33,7 @@ Der exergetische Gesamtwirkungsgrad einer Gasturbinen-WHRU wird aus den Exergien
 - Exergievernichtung (ΔĖ<sub>destruction</sub>) und exergetischer Wirkungsgrad (η<sub>ex</sub>), je Reihe ausgewertet, zusammen mit dem kumulierten Anteil an der gesamten Exergievernichtung.
 
 ## Zentrale Ergebnisse
-- **Exergetischer Gesamtwirkungsgrad:** η<sub>ex</sub> = 56,90 %, bei **2,825 MW** vernichteter Exergie.
+- **Exergetischer Gesamtwirkungsgrad:** η<sub>ex</sub> = **56,90 %**, bei **2,825 MW** vernichteter Exergie.
 - **Verteilung der Exergievernichtung:**
 
 | Konfiguration | Anteil der Vernichtung in den ersten 3 Reihen | Erreichter kumulierter Anteil |
