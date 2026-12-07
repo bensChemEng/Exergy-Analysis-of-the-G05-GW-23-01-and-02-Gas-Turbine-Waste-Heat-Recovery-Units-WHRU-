@@ -33,7 +33,7 @@ Le rendement exergétique global d'une WHRU de turbine à gaz est calculé à pa
 - Destruction d'exergie (ΔĖ<sub>destruction</sub>) et rendement exergétique (η<sub>ex</sub>) évalués pour chaque rangée, avec la part cumulée de la destruction d'exergie totale.
 
 ## Résultats clés
-- **Rendement exergétique global :** η<sub>ex</sub> = 56,90 %, avec **2,825 MW** d'exergie détruite.
+- **Rendement exergétique global :** η<sub>ex</sub> = **56,90 %**, avec **2,825 MW** d'exergie détruite.
 - **Distribution de la destruction d'exergie :**
 
 | Configuration | Part de la destruction dans les 3 premières rangées | Part cumulée atteinte |
