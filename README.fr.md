@@ -59,7 +59,7 @@ Un profil de température linéaire entre les entrées et les sorties des deux c
   <em>Figure 3 : Comparaison combinée rangée par rangée des profils de température linéaire et de répartition de UA, du rendement exergétique (η<sub>ex</sub>) et de la destruction d'exergie (ΔĖ<sub>destruction</sub>).</em>
 </p>
 
-Les graphiques OriginLab combinés montrent l'importance d'utiliser un UA propre à chaque rangée (répartition de UA) plutôt qu'un profil de température linéaire entre les entrées et les sorties des deux courants. Le profil linéaire impose une charge thermique constante de 829 kW à chaque rangée, ce qui exigerait que UA varie d'un facteur d'environ 8 le long de l'unité, ce qui n'est pas physiquement possible pour la géométrie installée.
+Les graphiques Veusz combinés montrent l'importance d'utiliser un UA propre à chaque rangée (répartition de UA) plutôt qu'un profil de température linéaire entre les entrées et les sorties des deux courants. Le profil linéaire impose une charge thermique constante de 829 kW à chaque rangée, ce qui exigerait que UA varie d'un facteur d'environ 8 le long de l'unité, ce qui n'est pas physiquement possible pour la géométrie installée.
 
 ## Outils
 Microsoft Excel: Calculs
