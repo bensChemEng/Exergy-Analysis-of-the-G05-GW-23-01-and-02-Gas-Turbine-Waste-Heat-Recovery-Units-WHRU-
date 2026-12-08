@@ -13,9 +13,10 @@
 ## Contents
 
 - [Overview](#overview)
-- [Method](#methods)
+- [Method](#method)
 - [Key Results](#key-results)
-- [Why the UA Split Matters](#Why-the-UA-Split-Matters)
+- [Why the UA Split Matters](#why-the-ua-split-matters)
+- [Figures](#figures)
 - [Tools](#tools)
 - [Skills](#skills)
 - [Notes](#notes)
@@ -23,17 +24,17 @@
 ## Overview
 Exergy analysis of a double Waste Heat Recovery Unit (WHRU) installation recovering heat from the exhaust gases of the booster gas compressor turbines in a Central Processing Facility (CPF) for natural gas treatment.
 
-The overall exergy efficiency of a gas-turbine WHRU is calculated from the gas and oil exergies evaluated row by row over the 16 rows of the unit. Two temperature profile configurations are compared to show how the modeling assumption changes the location and magnitude of the exergy destruction.
+The exergy efficiency of a gas-turbine WHRU is calculated from the gas and oil exergies evaluated row by row over the 15 rows of the model. Two temperature profile configurations are compared to show how the modeling assumption changes the location and magnitude of the exergy destruction.
 
 ## Method
-- Gas and oil exergies computed for each of the **16 rows** of the WHRU.
+- Gas and oil exergies computed for each of the **15 rows** of the model.
 - Two configurations compared:
   - **Linear temperature profile:** linear temperature rise of the oil and linear temperature decay of the exhaust gas between the unit inlets and outlets.
   - **UA split:** row-specific UA, temperatures and pressures.
 - Exergy destruction (ΔĖ<sub>destruction</sub>) and exergy efficiency (η<sub>ex</sub>) evaluated per row, together with the cumulative share of the total exergy destruction.
 
 ## Key Results
-- **Overall exergy efficiency:** η<sub>ex</sub> = 57,666 %, with **2,735 MW** of exergy destroyed.
+- **Exergy efficiency:** η<sub>ex</sub> = 56,899 %, with **2,825 MW** of exergy destroyed (the same for both configurations, which share the same inlet and outlet states).
 - **Distribution of the exergy destruction:**
 
 | Configuration | Share of destruction in the first 3 rows | Cumulative share reached |
@@ -42,7 +43,7 @@ The overall exergy efficiency of a gas-turbine WHRU is calculated from the gas a
 | Linear temperature profile | 27,80 % | 90,38 % by row 12 |
 
 ## Why the UA Split Matters
-A linear temperature profile between the inlets and outlets of both streams forces a constant UA of **850 kW/°C** on every row. This is not physically possible, because UA changes from row to row as heat is transferred between the exhaust gas and the heating oil flowing inside the tubes. The UA split decay accounts for this variation, and it shows that the exergy destruction is concentrated in the first rows of the unit, which the linear profile spreads out over many more rows.
+A linear temperature profile between the inlets and outlets of both streams forces the same thermal duty on every row (12436 kW / 15 = **829 kW**). The gas-to-oil temperature difference shrinks from about 403 K at the hot end to about 35 K at the cold end, so carrying a constant duty would require a UA rising from about **2,1 kW/K** on the first row to about **17,9 kW/K** on the last, a factor of about 8, whereas the installed rows have a nearly uniform UA of about 4 to 6 kW/K. This is not physically possible, because UA is set by the geometry and the film coefficients of each row, not by the temperature profile imposed on the unit. The UA split uses the row-specific UA, so the row duty decays from about 1,7 MW on the first row to about 0,2 MW on the last, and it shows that the exergy destruction is concentrated in the first rows of the unit (18,8 % in the first row against 9,5 % with the linear profile), which the linear profile spreads out over many more rows.
 
 ## Figures
 
@@ -58,12 +59,12 @@ A linear temperature profile between the inlets and outlets of both streams forc
   <em>Figure 3: Combined Row-by-Row Linear Temperature vs UA Split profiles, Exergy Efficiency (η<sub>ex</sub>) and Exergy Destruction (ΔĖ<sub>destruction</sub>) Comparison.</em>
 </p>
 
-The combined OriginLab plots show the importance of using a UA split decay over each row, rather than a linear temperature profile between the inlets and outlets for both streams, which forces a UA of 850 kW/°C on each row. This is physically not possible, since UA changes on each row when heat transfer takes place between the exhaust gas and the heating oil inside the tubes.
+The combined OriginLab plots show the importance of using a row-specific UA (UA split) rather than a linear temperature profile between the inlets and outlets of both streams. The linear profile forces a constant thermal duty of 829 kW on each row, which would require UA to vary by a factor of about 8 along the unit, and this is physically not possible for the installed geometry.
 
 ## Tools
 Microsoft Excel (Calculations), Veusz (Plots)
 
-## Skils
+## Skills
 Exergy Analysis - Exergy Efficiency - Exergy Destruction - Waste Heat Recovery Unit Modeling and Analysis
 
 ## Notes
