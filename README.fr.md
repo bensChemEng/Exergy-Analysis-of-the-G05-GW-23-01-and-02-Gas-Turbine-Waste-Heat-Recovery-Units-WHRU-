@@ -63,6 +63,7 @@ Les graphiques OriginLab combinés montrent l'importance d'utiliser un UA propre
 
 ## Outils
 Microsoft Excel: Calculs
+
 Veusz: Graphiques Scientifiques
 
 ## Compétences
