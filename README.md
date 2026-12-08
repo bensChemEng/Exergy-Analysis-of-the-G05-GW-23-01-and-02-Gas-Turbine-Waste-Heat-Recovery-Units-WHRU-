@@ -34,7 +34,7 @@ The exergy efficiency of a gas-turbine WHRU is calculated from the gas and oil e
 - Exergy destruction (ΔĖ<sub>destruction</sub>) and exergy efficiency (η<sub>ex</sub>) evaluated per row, together with the cumulative share of the total exergy destruction.
 
 ## Key Results
-- **Exergy efficiency:** η<sub>ex</sub> = 56,899 %, with **2,825 MW** of exergy destroyed (the same for both configurations, which share the same inlet and outlet states).
+- **Exergy efficiency:** η<sub>ex</sub> = **56,899 %**, with **2,825 MW** of exergy destroyed (the same for both configurations, which share the same inlet and outlet states).
 - **Distribution of the exergy destruction:**
 
 | Configuration | Share of destruction in the first 3 rows | Cumulative share reached |
