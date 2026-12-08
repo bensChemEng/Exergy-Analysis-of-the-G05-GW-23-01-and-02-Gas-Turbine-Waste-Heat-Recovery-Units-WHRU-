@@ -59,7 +59,7 @@ Ein linearer Temperaturverlauf zwischen den Ein- und Austritten beider Ströme e
   <em>Abbildung 3: Kombinierter reihenweiser Vergleich der Profile bei linearem Temperaturverlauf und UA-Aufteilung, des exergetischen Wirkungsgrads (η<sub>ex</sub>) und der Exergievernichtung (ΔĖ<sub>destruction</sub>).</em>
 </p>
 
-Die kombinierten OriginLab-Diagramme zeigen, wie wichtig es ist, ein reihenspezifisches UA (UA-Aufteilung) zu verwenden, anstelle eines linearen Temperaturverlaufs zwischen den Ein- und Austritten beider Ströme. Das lineare Profil erzwingt in jeder Reihe eine konstante Wärmeleistung von 829 kW, wofür UA entlang der Anlage um etwa den Faktor 8 variieren müsste; das ist für die installierte Geometrie physikalisch nicht möglich.
+Die kombinierten Veusz-Diagramme zeigen, wie wichtig es ist, ein reihenspezifisches UA (UA-Aufteilung) zu verwenden, anstelle eines linearen Temperaturverlaufs zwischen den Ein- und Austritten beider Ströme. Das lineare Profil erzwingt in jeder Reihe eine konstante Wärmeleistung von 829 kW, wofür UA entlang der Anlage um etwa den Faktor 8 variieren müsste; das ist für die installierte Geometrie physikalisch nicht möglich.
 
 ## Werkzeuge
 Microsoft Excel: Berechnungen
