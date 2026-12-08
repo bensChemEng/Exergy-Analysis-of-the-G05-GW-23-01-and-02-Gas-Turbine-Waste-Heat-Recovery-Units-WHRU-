@@ -59,10 +59,12 @@ A linear temperature profile between the inlets and outlets of both streams forc
   <em>Figure 3: Combined Row-by-Row Linear Temperature vs UA Split profiles, Exergy Efficiency (η<sub>ex</sub>) and Exergy Destruction (ΔĖ<sub>destruction</sub>) Comparison.</em>
 </p>
 
-The combined OriginLab plots show the importance of using a row-specific UA (UA split) rather than a linear temperature profile between the inlets and outlets of both streams. The linear profile forces a constant thermal duty of 829 kW on each row, which would require UA to vary by a factor of about 8 along the unit, and this is physically not possible for the installed geometry.
+The combined Veusz plots show the importance of using a row-specific UA (UA split) rather than a linear temperature profile between the inlets and outlets of both streams. The linear profile forces a constant thermal duty of 829 kW on each row, which would require UA to vary by a factor of about 8 along the unit, and this is physically not possible for the installed geometry.
 
 ## Tools
-Microsoft Excel (Calculations), Veusz (Plots)
+Microsoft Excel: Mode Establishment and Calculations
+
+Veusz: Scientific Plots
 
 ## Skills
 Exergy Analysis - Exergy Efficiency - Exergy Destruction - Waste Heat Recovery Unit Modeling and Analysis
